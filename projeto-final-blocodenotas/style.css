@@ -1,0 +1,134 @@
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+    font-family: Arial, sans-serif;
+}
+
+body {
+    background-color: #f0f2f5;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    padding: 20px;
+}
+
+.app-container {
+    display: flex;
+    background: #ffffff;
+    width: 100%;
+    max-width: 850px;
+    height: 500px;
+    border-radius: 10px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+    overflow: hidden;
+}
+
+.sidebar {
+    width: 35%;
+    background: #f8f9fa;
+    border-right: 1px solid #e0e0e0;
+    display: flex;
+    flex-direction: column;
+}
+
+.sidebar-header {
+    padding: 15px;
+    border-bottom: 1px solid #e0e0e0;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.sidebar-header h2 {
+    font-size: 1.1rem;
+    color: #333;
+}
+
+#listaNotas {
+    list-style: none;
+    overflow-y: auto;
+    flex: 1;
+}
+
+#listaNotas li {
+    padding: 14px 15px;
+    border-bottom: 1px solid #eaeaea;
+    cursor: pointer;
+    transition: background 0.2s;
+}
+
+#listaNotas li:hover {
+    background: #e9ecef;
+}
+
+#listaNotas li.ativa {
+    background: #e3f2fd;
+    border-left: 4px solid #1976d2;
+}
+
+.nota-titulo-item {
+    font-weight: bold;
+    color: #1a1a1a;
+    margin-bottom: 4px;
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+}
+
+.nota-data-item {
+    font-size: 0.75rem;
+    color: #777;
+}
+
+
+.editor {
+    width: 65%;
+    padding: 20px;
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+#inputTitulo {
+    padding: 10px;
+    font-size: 1.2rem;
+    font-weight: bold;
+    border: 1px solid #ccc;
+    border-radius: 6px;
+}
+
+#inputConteudo {
+    flex: 1;
+    padding: 12px;
+    font-size: 1rem;
+    border: 1px solid #ccc;
+    border-radius: 6px;
+    resize: none;
+    line-height: 1.5;
+}
+
+.acoes {
+    display: flex;
+    justify-content: flex-end;
+    gap: 10px;
+}
+
+button {
+    padding: 9px 16px;
+    border: none;
+    border-radius: 6px;
+    color: white;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+.btn-primario { background-color: #1976d2; }
+.btn-primario:hover { background-color: #1565c0; }
+
+.btn-sucesso { background-color: #2e7d32; }
+.btn-sucesso:hover { background-color: #256428; }
+
+.btn-perigo { background-color: #c62828; }
+.btn-perigo:hover { background-color: #a31f1f; }

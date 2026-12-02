@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cronômetro em JS</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="container">
+        <div class="painel-esquerdo">
+            <div id="visor">00:00:00</div>
+
+            <div class="controles">
+                <button id="btn-iniciar">Iniciar</button>
+                <button id="btn-pausar">Pausar</button>
+                <button id="btn-parar">Zerar</button>
+            </div>
+
+            <p class="atalhos">Atalhos: [I] Iniciar | [P] Pausar | [Z] Zerar</p>
+        </div>
+
+        <div class="painel-direito">
+            <h2>Paradas</h2>
+            <ul id="lista-paradas"></ul>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>

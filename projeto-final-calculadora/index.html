@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Calculadora simples em JS</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+        <!-- Aqui criei uma class calculadora para abraçar todo o layout da aplicação-->
+    <div class="calculadora"> 
+
+            <!-- Implementei uma tag input com o atributo id="visor" para identificação de forma única e o 
+            atributo readonly para deixar apenas como leitura, impedindo que o usuário digite diretamente nela -->
+        <input type="text" id="visor" readonly>
+
+            <!-- Aqui criei a tag/container para englobar os botões e implementei a class botoes para atribuir
+            caracteristicas do CSS e JS-->
+        <div class="botoes">
+                <!-- TAG's filhos da div -->
+            <button class="operador">+</button>
+            <button class="operador">-</button>
+            <button class="operador">*</button>
+            <button class="operador">/</button>
+
+            <button>7</button>
+            <button>8</button>
+            <button>9</button>
+            <button id="igual">=</button>
+
+            <button>4</button>
+            <button>5</button>
+            <button>6</button>
+
+            <button>1</button>
+            <button>2</button>
+            <button>3</button>
+
+            <button>0</button>
+            <button>.</button>
+            <button id="limpar">C</button>
+
+        </div>
+    </div>
+    <script src="script.js"></script>
+
+</body>
+</html>
+
+
+
+
+
+
+<!-- RESUMO DE ESTUDOS -->
+
+<!-- 
+
+                                            ESPECIFICIDADE DO CSS
+    PESO BAIXO
+        1.TAG: aplica o estilo em todas as tags daquele tipo na página (o mais genérico)
+
+        2.CLASSE(.), ATRIBUTO ([]) e PSEUDO-CLASSE (:): um pouco mais específico que a TAG, aplica
+        o estilo a todos os elementos da mesma classe.
+        Regra importante! Dentro de um mesmo elemento com várias class a class que foi escrita por
+        última no CSS, regra cascata, é a que vence. A ORDEM QUE A 'CLASS' É ESCRITA NO HTML NÃO 
+        IMPORTA PARA O CRITÉRIO.
+            É chamdo usando o '.'
+
+        Os pesos de class, atributo e pseudo-class são o mesmo e seguema mesma regra de declaração no CSS.
+
+
+        RESUMO: compreender a declaração da class no CSS para manipular adequadamente no HTML.
+
+        3.ID (#): Esse identificador deve ser ÚNICO dentro de toda a pag HTML (cpf do elemento)
+            É chamado usando o '#'
+            Por ter pesso maior, vence qualquer quantidade de class num elemento.
+
+        4.INLINE: é a declaração do atributo dentro do próprio elemento no HTML e por isso é mais específico
+        que o ID.
+
+        5. !IMPORTANT: atropela todas as outras regras.
+    
+    PESO ALTO
+
+    DESCREVER AS REGRAS DE COMBINAÇÕES E PESOS DAS ESPECIFICIDADES;
+
+
+                                            CASE SENSITIVE
+    No HTML, CSS e Javascript o #id e class diferenciam mausc de minusc
+    Kebab-case: em class e id sempre usar minúsculo e hífen: class="botao-operador"
+    NUNCA: começar com número, ter espaço no nome ou usar ç~é....
+
+
+
+
+-->
+
+<!-- seu comentário aqui -->

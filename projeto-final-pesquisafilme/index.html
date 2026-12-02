@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Buscador de Filmes - OMDb API</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header class="topo">
+        <h1>Buscador de Filmes</h1>
+        <div class="barra-busca">
+            <input type="text" id="inputBusca" placeholder="Digite o título do filme (ex: Batman, Star Trek, Matrix)...">
+            <button id="btnBuscar">Buscar</button>
+        </div>
+    </header>
+
+    <main class="container">
+        <p id="status" class="status">Digite o nome de um filme acima para pesquisar.</p>
+        <section id="gradeFilmes" class="grade-filmes"></section>
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>

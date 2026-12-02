@@ -1,0 +1,131 @@
+
+/* Estrutura feita para  zerar margem e garantir que o padding não passe o tamanho das caixas, 
+como tem o * no começo se aplica a toda a aplicação*/
+/* Garante que padding e border sejam incluídos dentro do tamanho total (width/height) 
+de cada elemento, sem somar por fora */
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+        /*Aqui ativei o flex do boddy: sistema criado para organizar unidirecionalmente os 
+        elementos dentro do container  */
+    display: flex;
+        /*Justify-content e align-items são pripriedades exclusivas de layout e dependenm do flex ou grid*/
+    justify-content: center;
+    align-items: center;
+
+        /*Os demais itens são propriedades gerais das tag's/container's, não dependem de flex ou grid*/
+        /*Precisei definir a altura em 100% da tela pois o boddy nao tem elemento suficiente para ocupar,
+        já a largura vem por padrão ocupar 100% da tela por isso não precisa declarar*/
+    height: 100vh;
+    background-color: #f0f2f5;
+    font-family: Arial, sans-serif;
+}
+
+.calculadora{
+        /*pq defini apeans a largura e não a altura? por boa prática, definimos apenas a largura que queremos
+         e deixamos a altura ser definida conforme os elementos internos da aplicação*/
+    width: 300px;
+    background-color: #22252a;
+    padding: 20px;
+    border-radius: 15px;
+    box-shadow: 0px 10px 25px rgba(0, 0, 0, 0.2);
+}
+
+#visor {
+        /*defini a largura 100% para ocupar todo o espaço que definimos no .calculadora.
+        Como defini um padding de 20px no .calculadora ele vai descontar esses 20px do border do .calculadora 
+        e definir o tamanho, como a largura é de 300px temos 300-20-20=260px de largura do visor */
+    width: 100%;
+    height: 60px;
+    background-color: #32363e;
+    color: #ffffff;
+    border: none;
+    border-radius: 8px;
+    margin-bottom: 20px;
+
+        /*Aqui nesse padding definimos que o elemento interno dele iniciará com uma distancia de 0px na
+        vertical e 15px em cada lado na horizontal*/
+    padding: 0 15px;
+         /*rem (Root EM): multiplicador do font-size raiz, é usada para dar acessibilidade a página, 
+         caso alguém aumente a fonte da página todos os elementos com rem aumentam também*/
+    font-size: 2rem;
+    text-align: right;
+}
+
+.botoes {
+        /*Aqui ativei o grid do botoes: divide o container botoes em uma "tabela" com linhas e colunas */
+    display: grid;
+        /*Aqui defini quantas linhas e colunas o grid vai ter*/
+    grid-template-columns: repeat(4, 1fr);
+        /*O gat define um espaçamento entre as linhas e colunas*/
+    gap: 10px;
+}
+
+    /*Aqui estilizei todos os botões que estão dentro do .botoes;
+    Legal ver que pela forma .botoes button ele pega as características do .botoes e soma o button que 
+    defini aqui*/
+.botoes button {
+    height: 55px;
+    font-size: 1.2rem;
+    border: none;
+    border-radius: 8px;
+    background-color: #3e424b;
+    color: #ffffff;
+        /*pointer altera a seta em uma mão ao passar sobre o botão para indicar que é clicavel*/
+    cursor: pointer;
+        /*Faz a animação do botão*/
+    transition: background-color 0.2s;
+}
+
+    /*Aqui temos a aplicação de uma pseudo-classe.
+    Para estudar a ESPECIFICIDADE: aqui somamos a classe .botoes(10) + a tag button (1)
+     + pseudo-classe :houver (10) = 21 pts. 
+     Esse tópico vai fazer com que o botão reaja usadno o tempo definido no transition no .botton button
+     IMPORTANTE: se der espaço entre o button e :hover muda o resultado e se aplica apenas aos filhos 
+     e nao ao próprio botão
+    */
+.botoes button:hover {
+    background-color: #505561;
+}
+
+/* Botões de operações (usa PONTO . porque é class) */
+.botoes button.operador {
+    background-color: #f39c12;
+    color: #ffffff;
+}
+
+.botoes button.operador:hover {
+    background-color: #e67e22;
+}
+
+/* Botão de resultado (usa TRALHA # porque é id) */
+#igual {
+    background-color: #27ae60;
+    color: #ffffff;
+    grid-row: span 4;
+    height: auto;
+}
+
+#igual:hover {
+    background-color: #219150;
+}
+
+/* Botão de limpar (usa TRALHA # porque é id) */
+#limpar {
+    background-color: #c0392b;
+    color: #ffffff;
+}
+
+#limpar:hover {
+    background-color: #a93226;
+}
+
+
+/*
+    CSS Box Model:Conteúdo -> Padding -> Border -> Margin.
+
+*/
